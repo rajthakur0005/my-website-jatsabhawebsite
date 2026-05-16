@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JatSabha Advertisement</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+ROOT
+========================= */
+
+:root{
+
+--primary:#5e1020;
+--secondary:#8e1731;
+--gold:#ffc96b;
+--light:#fff8ef;
+--white:#fff;
+--dark:#121212;
+
+}
+
+/* =========================
+GLOBAL
+========================= */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--light);
+overflow-x:hidden;
+}
+
+/* =========================
+HEADER
+========================= */
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+
+padding:20px 7%;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+background:rgba(12,12,12,0.45);
+
+backdrop-filter:blur(16px);
+
+z-index:99999;
+
+border-bottom:1px solid rgba(255,255,255,0.08);
+
+}
+
+.left-nav,
+.right-nav{
+
+display:flex;
+align-items:center;
+gap:28px;
+
+}
+
+.left-nav a,
+.right-nav a{
+
+text-decoration:none;
+color:white;
+
+font-size:15px;
+font-weight:500;
+
+position:relative;
+
+transition:0.4s;
+
+}
+
+.left-nav a::after,
+.right-nav a::after{
+
+content:'';
+
+position:absolute;
+
+left:0;
+bottom:-8px;
+
+width:0%;
+height:2px;
+
+background:linear-gradient(
+90deg,
+#ffc96b,
+#ff8f50
+);
+
+transition:0.4s;
+
+}
+
+.left-nav a:hover::after,
+.right-nav a:hover::after{
+width:100%;
+}
+
+.left-nav a:hover,
+.right-nav a:hover{
+color:#ffc96b;
+}
+
+.active-link{
+
+color:#ffc96b !important;
+
+}
+
+.active-link::after{
+width:100% !important;
+}
+
+.logo{
+
+font-size:42px;
+font-weight:800;
+
+color:white;
+
+letter-spacing:1px;
+
+}
+
+.logo span{
+color:#ffc96b;
+}
+
+/* =========================
+HERO
+========================= */
+
+.hero{
+
+height:85vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+padding:160px 20px 100px;
+
+position:relative;
+
+overflow:hidden;
+
+background:
+
+linear-gradient(
+135deg,
+rgba(0,0,0,0.9),
+rgba(94,16,32,0.88),
+rgba(0,0,0,0.92)
+),
+
+url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1800&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+
+}
+
+.hero::before{
+
+content:'';
+
+position:absolute;
+
+width:700px;
+height:700px;
+
+background:rgba(255,201,107,0.08);
+
+border-radius:50%;
+
+top:-250px;
+left:-180px;
+
+filter:blur(60px);
+
+}
+
+.hero-content{
+
+position:relative;
+z-index:2;
+
+max-width:1000px;
+
+}
+
+.hero h1{
+
+font-size:72px;
+
+font-weight:800;
+
+line-height:1.1;
+
+color:white;
+
+margin-bottom:25px;
+
+}
+
+.hero h1 span{
+color:var(--gold);
+}
+
+.hero p{
+
+font-size:20px;
+
+line-height:2;
+
+color:#f1f1f1;
+
+max-width:850px;
+
+margin:auto;
+
+margin-bottom:40px;
+
+}
+
+.hero-btn{
+
+display:inline-block;
+
+padding:18px 48px;
+
+border-radius:15px;
+
+background:linear-gradient(
+90deg,
+#ffc96b,
+#ff914d
+);
+
+color:black;
+
+text-decoration:none;
+
+font-size:22px;
+font-weight:700;
+
+transition:0.4s;
+
+box-shadow:0 12px 28px rgba(0,0,0,0.3);
+
+}
+
+.hero-btn:hover{
+
+transform:translateY(-8px);
+
+}
+
+/* =========================
+SECTION
+========================= */
+
+.section{
+
+padding:110px 8%;
+
+}
+
+.section-title{
+
+font-size:50px;
+
+text-align:center;
+
+margin-bottom:70px;
+
+color:var(--primary);
+
+position:relative;
+
+}
+
+.section-title::after{
+
+content:'';
+
+position:absolute;
+
+left:50%;
+transform:translateX(-50%);
+
+bottom:-18px;
+
+width:90px;
+height:5px;
+
+background:linear-gradient(
+90deg,
+var(--gold),
+var(--secondary)
+);
+
+border-radius:20px;
+
+}
+
+/* =========================
+ADVERTISEMENT GRID
+========================= */
+
+.ads-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(320px,1fr));
+
+gap:35px;
+
+}
+
+.ads-card{
+
+background:white;
+
+border-radius:28px;
+
+overflow:hidden;
+
+box-shadow:0 15px 35px rgba(0,0,0,0.08);
+
+transition:0.4s;
+
+}
+
+.ads-card:hover{
+
+transform:translateY(-12px);
+
+}
+
+.ads-card img{
+
+width:100%;
+height:240px;
+
+object-fit:cover;
+
+}
+
+.ads-content{
+
+padding:32px;
+
+text-align:center;
+
+}
+
+.ads-logo{
+
+width:90px;
+
+height:90px;
+
+object-fit:contain;
+
+margin-bottom:20px;
+
+}
+
+.ads-content h3{
+
+font-size:30px;
+
+margin-bottom:18px;
+
+color:var(--primary);
+
+}
+
+.ads-content p{
+
+line-height:1.9;
+
+color:#666;
+
+margin-bottom:25px;
+
+}
+
+.ads-btn{
+
+display:inline-block;
+
+padding:14px 32px;
+
+border-radius:12px;
+
+background:linear-gradient(
+90deg,
+#ffc96b,
+#ff914d
+);
+
+text-decoration:none;
+
+font-weight:700;
+
+color:black;
+
+transition:0.4s;
+
+}
+
+.ads-btn:hover{
+
+transform:translateY(-5px);
+
+}
+
+/* =========================
+PROMOTION SECTION
+========================= */
+
+.promo{
+
+margin-top:80px;
+
+background:linear-gradient(
+90deg,
+#5e1020,
+#8e1731
+);
+
+padding:70px;
+
+border-radius:35px;
+
+text-align:center;
+
+color:white;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.promo::before{
+
+content:'';
+
+position:absolute;
+
+width:500px;
+height:500px;
+
+background:rgba(255,255,255,0.05);
+
+border-radius:50%;
+
+top:-200px;
+right:-150px;
+
+}
+
+.promo h2{
+
+font-size:54px;
+
+margin-bottom:25px;
+
+position:relative;
+
+z-index:2;
+
+}
+
+.promo p{
+
+font-size:19px;
+
+line-height:2;
+
+max-width:850px;
+
+margin:auto;
+
+margin-bottom:35px;
+
+position:relative;
+
+z-index:2;
+
+}
+
+/* =========================
+FOOTER
+========================= */
+
+footer{
+
+background:#111;
+
+color:white;
+
+padding:50px 8%;
+
+text-align:center;
+
+margin-top:80px;
+
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:900px){
+
+.left-nav,
+.right-nav{
+display:none;
+}
+
+.logo{
+font-size:34px;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.promo{
+padding:40px 25px;
+}
+
+.promo h2{
+font-size:36px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<nav class="left-nav">
+
+<a href="index.html">Home</a>
+<a href="index.html#about">About</a>
+<a href="index.html#features">Features</a>
+<a href="news.html">News</a>
+
+</nav>
+
+<div class="logo">
+Jat<span>Sabha</span>
+</div>
+
+<nav class="right-nav">
+
+<a href="index.html#community">Community</a>
+<a href="advertisement.html" class="active-link">Advertisement</a>
+<a href="index.html#gallery">Gallery</a>
+<a href="index.html#register">Register</a>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+Premium <span>Advertisement</span>
+</h1>
+
+<p>
+
+Promote your business, startup, shop,
+services and professional brand inside
+India’s premium digital community platform.
+
+</p>
+
+<a href="#ads" class="hero-btn">
+Advertise Now
+</a>
+
+</div>
+
+</section>
+
+<!-- ADS SECTION -->
+
+<section class="section" id="ads">
+
+<h2 class="section-title">
+Business Promotions
+</h2>
+
+<div class="ads-grid">
+
+<!-- CARD 1 -->
+
+<div class="ads-card">
+
+<img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?q=80&w=1400&auto=format&fit=crop">
+
+<div class="ads-content">
+
+<img
+class="ads-logo"
+src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+>
+
+<h3>
+Business Branding
+</h3>
+
+<p>
+
+Promote your company and grow
+your customer reach inside the community.
+
+</p>
+
+<a href="#" class="ads-btn">
+View Details
+</a>
+
+</div>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="ads-card">
+
+<img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?q=80&w=1400&auto=format&fit=crop">
+
+<div class="ads-content">
+
+<img
+class="ads-logo"
+src="https://cdn-icons-png.flaticon.com/512/2910/2910791.png"
+>
+
+<h3>
+Startup Promotion
+</h3>
+
+<p>
+
+Showcase your startup and connect
+with investors and professionals.
+
+</p>
+
+<a href="#" class="ads-btn">
+View Details
+</a>
+
+</div>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="ads-card">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1400&auto=format&fit=crop">
+
+<div class="ads-content">
+
+<img
+class="ads-logo"
+src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png"
+>
+
+<h3>
+Digital Marketing
+</h3>
+
+<p>
+
+Promote services and products using
+our premium digital advertisement network.
+
+</p>
+
+<a href="#" class="ads-btn">
+View Details
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PROMO -->
+
+<div class="promo">
+
+<h2>
+Grow Your Business With JatSabha
+</h2>
+
+<p>
+
+Reach thousands of members, professionals,
+families and entrepreneurs through our
+modern digital platform and premium promotions.
+
+</p>
+
+<a href="#" class="hero-btn">
+Become A Sponsor
+</a>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 JatSabha Community — Advertisement Portal
+</p>
+
+</footer>
+
+</body>
+
+</html>

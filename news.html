@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JatSabha News</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+
+--primary:#5e1020;
+--secondary:#8e1731;
+--gold:#ffc96b;
+--light:#fff8ef;
+--white:#fff;
+--dark:#111;
+
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:var(--light);
+overflow-x:hidden;
+}
+
+/* =========================
+HEADER
+========================= */
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+
+padding:20px 7%;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+background:rgba(0,0,0,0.4);
+
+backdrop-filter:blur(15px);
+
+z-index:9999;
+
+}
+
+.logo{
+
+font-size:40px;
+font-weight:800;
+
+color:white;
+
+}
+
+.logo span{
+color:var(--gold);
+}
+
+nav{
+display:flex;
+gap:28px;
+}
+
+nav a{
+
+text-decoration:none;
+color:white;
+
+font-size:15px;
+font-weight:500;
+
+transition:0.4s;
+
+position:relative;
+
+}
+
+nav a::after{
+
+content:'';
+
+position:absolute;
+
+left:0;
+bottom:-7px;
+
+width:0%;
+height:2px;
+
+background:var(--gold);
+
+transition:0.4s;
+
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+nav a:hover{
+color:var(--gold);
+}
+
+/* =========================
+HERO
+========================= */
+
+.hero{
+
+height:70vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+padding:120px 20px 80px;
+
+background:
+
+linear-gradient(
+135deg,
+rgba(0,0,0,0.88),
+rgba(94,16,32,0.85),
+rgba(0,0,0,0.9)
+),
+
+url('https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1800&auto=format&fit=crop');
+
+background-size:cover;
+background-position:center;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.hero::before{
+
+content:'';
+
+position:absolute;
+
+width:600px;
+height:600px;
+
+background:rgba(255,201,107,0.08);
+
+border-radius:50%;
+
+top:-200px;
+left:-200px;
+
+filter:blur(50px);
+
+}
+
+.hero-content{
+
+position:relative;
+z-index:2;
+
+}
+
+.hero h1{
+
+font-size:90px;
+
+font-weight:800;
+
+color:white;
+
+margin-bottom:20px;
+
+}
+
+.hero h1 span{
+color:var(--gold);
+}
+
+.hero p{
+
+font-size:20px;
+
+line-height:2;
+
+max-width:850px;
+
+margin:auto;
+
+color:#f2f2f2;
+
+}
+
+/* =========================
+SECTION
+========================= */
+
+.section{
+
+padding:110px 8%;
+
+}
+
+.section-title{
+
+font-size:52px;
+
+text-align:center;
+
+margin-bottom:70px;
+
+color:var(--primary);
+
+position:relative;
+
+}
+
+.section-title::after{
+
+content:'';
+
+position:absolute;
+
+left:50%;
+transform:translateX(-50%);
+
+bottom:-18px;
+
+width:100px;
+height:5px;
+
+background:linear-gradient(
+90deg,
+var(--gold),
+var(--secondary)
+);
+
+border-radius:20px;
+
+}
+
+/* =========================
+BREAKING NEWS
+========================= */
+
+.breaking-news{
+
+background:linear-gradient(
+90deg,
+var(--primary),
+var(--secondary)
+);
+
+padding:18px 8%;
+
+display:flex;
+align-items:center;
+gap:20px;
+
+color:white;
+
+overflow:hidden;
+
+}
+
+.breaking-title{
+
+background:var(--gold);
+
+padding:10px 20px;
+
+border-radius:50px;
+
+color:black;
+
+font-weight:700;
+
+white-space:nowrap;
+
+}
+
+.marquee{
+
+white-space:nowrap;
+
+animation:marquee 20s linear infinite;
+
+font-size:16px;
+
+}
+
+@keyframes marquee{
+
+0%{
+transform:translateX(100%);
+}
+
+100%{
+transform:translateX(-100%);
+}
+
+}
+
+/* =========================
+NEWS GRID
+========================= */
+
+.news-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(320px,1fr));
+
+gap:35px;
+
+}
+
+.news-card{
+
+background:white;
+
+border-radius:28px;
+
+overflow:hidden;
+
+box-shadow:0 15px 35px rgba(0,0,0,0.08);
+
+transition:0.4s;
+
+}
+
+.news-card:hover{
+
+transform:translateY(-12px);
+
+}
+
+.news-card img{
+
+width:100%;
+height:240px;
+
+object-fit:cover;
+
+}
+
+.news-content{
+
+padding:30px;
+
+}
+
+.news-date{
+
+font-size:14px;
+
+font-weight:600;
+
+color:var(--secondary);
+
+margin-bottom:15px;
+
+}
+
+.news-content h3{
+
+font-size:28px;
+
+margin-bottom:18px;
+
+color:var(--primary);
+
+}
+
+.news-content p{
+
+line-height:1.9;
+
+color:#666;
+
+margin-bottom:25px;
+
+}
+
+.read-btn{
+
+display:inline-block;
+
+padding:14px 28px;
+
+border-radius:12px;
+
+background:linear-gradient(
+90deg,
+var(--gold),
+#ff9a4c
+);
+
+text-decoration:none;
+
+color:black;
+
+font-weight:700;
+
+transition:0.4s;
+
+}
+
+.read-btn:hover{
+
+transform:translateY(-5px);
+
+}
+
+/* =========================
+LATEST UPDATES
+========================= */
+
+.updates{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:40px;
+
+margin-top:70px;
+
+}
+
+.update-box{
+
+background:white;
+
+padding:40px;
+
+border-radius:28px;
+
+box-shadow:0 15px 35px rgba(0,0,0,0.08);
+
+}
+
+.update-box h2{
+
+font-size:34px;
+
+margin-bottom:25px;
+
+color:var(--primary);
+
+}
+
+.update-item{
+
+padding:18px 0;
+
+border-bottom:1px solid #eee;
+
+}
+
+.update-item:last-child{
+border-bottom:none;
+}
+
+.update-item h4{
+
+font-size:20px;
+
+margin-bottom:8px;
+
+color:var(--secondary);
+
+}
+
+.update-item p{
+
+line-height:1.8;
+
+color:#666;
+
+}
+
+/* =========================
+FOOTER
+========================= */
+
+footer{
+
+background:#111;
+
+color:white;
+
+padding:50px 8%;
+
+text-align:center;
+
+margin-top:80px;
+
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:900px){
+
+nav{
+display:none;
+}
+
+.hero h1{
+font-size:55px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.updates{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- =========================
+NEWS PAGE HEADER
+
+========================= -->
+
+<header>
+
+<nav class="left-nav">
+
+<a href="index.html">Home</a>
+<a href="index.html#about">About</a>
+<a href="index.html#features">Features</a>
+<a href="news.html" class="active-link">News</a>
+
+</nav>
+
+<div class="logo">
+Jat<span>Sabha</span>
+</div>
+
+<nav class="right-nav">
+
+<a href="index.html#community">Community</a>
+<a href="advertisement.html">Advertisement</a>
+<a href="index.html#gallery">Gallery</a>
+<a href="index.html#register">Register</a>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+Community <span>News</span>
+</h1>
+
+<p>
+
+Stay updated with the latest announcements,
+community programs,
+business events,
+sports activities and educational initiatives.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- BREAKING NEWS -->
+
+<div class="breaking-news">
+
+<div class="breaking-title">
+Breaking News
+</div>
+
+<div class="marquee">
+
+New Membership Drive Started • Youth Festival Registration Open • Business Expo Coming Soon • Scholarship Program Applications Started
+
+</div>
+
+</div>
+
+<!-- NEWS SECTION -->
+
+<section class="section">
+
+<h2 class="section-title">
+Latest Updates
+</h2>
+
+<div class="news-grid">
+
+<div class="news-card">
+
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1400&auto=format&fit=crop">
+
+<div class="news-content">
+
+<div class="news-date">
+15 September 2026
+</div>
+
+<h3>
+New Membership Drive
+</h3>
+
+<p>
+
+Online membership registration has officially started for all community members.
+
+</p>
+
+<a href="#" class="read-btn">
+Read More
+</a>
+
+</div>
+
+</div>
+
+<div class="news-card">
+
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1400&auto=format&fit=crop">
+
+<div class="news-content">
+
+<div class="news-date">
+22 September 2026
+</div>
+
+<h3>
+Business Networking Event
+</h3>
+
+<p>
+
+Professional entrepreneurs and business owners will join the annual networking meet.
+
+</p>
+
+<a href="#" class="read-btn">
+Read More
+</a>
+
+</div>
+
+</div>
+
+<div class="news-card">
+
+<img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1400&auto=format&fit=crop">
+
+<div class="news-content">
+
+<div class="news-date">
+1 October 2026
+</div>
+
+<h3>
+Youth Sports Festival
+</h3>
+
+<p>
+
+Community sports activities and leadership competitions announced for youth members.
+
+</p>
+
+<a href="#" class="read-btn">
+Read More
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- LATEST UPDATES -->
+
+<div class="updates">
+
+<div class="update-box">
+
+<h2>
+Upcoming Events
+</h2>
+
+<div class="update-item">
+
+<h4>
+Community Meeting
+</h4>
+
+<p>
+25 September — Main Sabha Hall
+</p>
+
+</div>
+
+<div class="update-item">
+
+<h4>
+Education Seminar
+</h4>
+
+<p>
+10 October — Community Center
+</p>
+
+</div>
+
+<div class="update-item">
+
+<h4>
+Business Expo
+</h4>
+
+<p>
+20 October — City Convention Hall
+</p>
+
+</div>
+
+</div>
+
+<div class="update-box">
+
+<h2>
+Announcements
+</h2>
+
+<div class="update-item">
+
+<h4>
+Scholarship Program
+</h4>
+
+<p>
+Applications are now open for students.
+</p>
+
+</div>
+
+<div class="update-item">
+
+<h4>
+Volunteer Registration
+</h4>
+
+<p>
+Join our community support programs.
+</p>
+
+</div>
+
+<div class="update-item">
+
+<h4>
+Premium Membership
+</h4>
+
+<p>
+Special premium membership features launched.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 JatSabha Community — News & Media Portal
+</p>
+
+</footer>
+
+</body>
+</html> 

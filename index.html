@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>JatSabha Premium Community</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+ <link rel="stylesheet" href="style.css">
+ 
+ 
+
+</head>
+
+<body>
+
+<!-- =========================
+HEADER
+========================= -->
+
+<header class="header">
+
+<!-- LEFT MENU -->
+
+<nav class="left-nav">
+
+<a href="index.html">HOME</a>
+<a href="news.html">News</a>
+<a href="advertisement.html">Advertisement</a>
+
+</nav>
+
+<!-- CENTER LOGO -->
+
+<div class="center-logo">
+
+<img
+src="images/jatsabha-logo.png"
+alt="JatSabha Logo"
+>
+
+</div>
+
+<!-- RIGHT MENU -->
+
+<nav class="right-nav">
+
+<a href="#">Contact Admin</a>
+<a href="#">Login</a>
+<a href="#">Register</a>
+
+<button class="search-btn">
+🔍
+</button>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<img
+class="hero-logo"
+src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+>
+
+<h1>
+Welcome To JatSabha
+</h1>
+
+<p>
+
+India’s premium digital community platform
+for members, families, professionals,
+events, business networking and social unity.
+
+</p>
+<h5>
+Join JatSabha — grow together as one community. 
+</h5>
+
+
+
+<div class="search-box">
+
+<input
+type="text"
+placeholder="Search Member..."
+id="searchInput"
+onkeyup="searchMembers()"
+>
+
+<button>
+🔍
+</button>
+
+</div>
+
+<a href="#register" class="hero-btn">
+Become A Member
+</a>
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+<div class="stat-box" onclick="openModal()">
+
+<div class="stat-icon">👥</div>
+
+<h3>Members</h3>
+
+<span id="memberCount">0</span>
+
+</div>
+
+<div class="stat-box">
+
+<div class="stat-icon">🎉</div>
+
+<h3>Events</h3>
+
+<span>12</span>
+
+</div>
+
+<div class="stat-box">
+
+<div class="stat-icon">📄</div>
+
+<h3>Activities</h3>
+
+<span>18</span>
+
+</div>
+
+<div class="stat-box">
+
+<div class="stat-icon">📰</div>
+
+<h3>News</h3>
+
+<span>8</span>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+
+<h2 class="section-title">
+About Community
+</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1400&auto=format&fit=crop">
+
+<div class="about-text">
+
+<h2>
+One Community One Vision
+</h2>
+
+<p>
+
+We are building a strong and premium digital community
+where members can connect,
+discover opportunities,
+join events,
+search professionals,
+and grow together.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="section" id="features">
+
+<h2 class="section-title">
+Premium Features
+</h2>
+
+<div class="features">
+
+<div class="feature-card">
+
+<div class="feature-icon">🤝</div>
+
+<h3>Community Support</h3>
+
+<p>
+Helping families and supporting social activities.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">💼</div>
+
+<h3>Business Network</h3>
+
+<p>
+Connect with professionals and entrepreneurs.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">🎓</div>
+
+<h3>Education Support</h3>
+
+<p>
+Scholarship and student development programs.
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<div class="feature-icon">🌐</div>
+
+<h3>Digital Directory</h3>
+
+<p>
+Search and connect with all members online.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COMMUNITY -->
+
+
+
+<section class="section" id="community">
+
+<h2 class="section-title">
+Community Highlights
+</h2>
+
+<div class="community-slider">
+
+<div class="slide-track">
+
+<!-- CARD 1 -->
+
+<div class="community-card">
+
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1400&auto=format&fit=crop">
+
+<div class="community-content">
+
+<h3>Annual Meeting</h3>
+
+<p>
+Professional community gathering with networking and leadership discussions.
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 2 -->
+
+<div class="community-card">
+
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1400&auto=format&fit=crop">
+
+<div class="community-content">
+
+<h3>Youth Festival</h3>
+
+<p>
+Sports and youth leadership activities for future growth and success.
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 3 -->
+
+<div class="community-card">
+
+<img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1400&auto=format&fit=crop">
+
+<div class="community-content">
+
+<h3>Education Program</h3>
+
+<p>
+Scholarship and educational support programs for students.
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 4 -->
+
+<div class="community-card">
+
+<img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?q=80&w=1400&auto=format&fit=crop">
+
+<div class="community-content">
+
+<h3>Business Meet</h3>
+
+<p>
+Connecting entrepreneurs and professionals for business growth.
+</p>
+
+</div>
+
+</div>
+
+<!-- CARD 5 -->
+
+<div class="community-card">
+
+<img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1400&auto=format&fit=crop">
+
+<div class="community-content">
+
+<h3>Social Unity</h3>
+
+<p>
+Creating stronger connections and digital community support.
+</p>
+
+</div>
+
+</div>
+
+<!-- DUPLICATE FOR CONTINUOUS LOOP -->
+
+<div class="community-card">
+
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1400&auto=format&fit=crop">
+
+<div class="community-content">
+
+<h3>Annual Meeting</h3>
+
+<p>
+Professional community gathering with networking and leadership discussions.
+</p>
+
+</div>
+
+</div>
+
+<div class="community-card">
+
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1400&auto=format&fit=crop">
+
+<div class="community-content">
+
+<h3>Youth Festival</h3>
+
+<p>
+Sports and youth leadership activities for future growth and success.
+</p>
+
+</div>
+
+</div>
+
+<div class="community-card">
+
+<img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1400&auto=format&fit=crop">
+
+<div class="community-content">
+
+<h3>Education Program</h3>
+
+<p>
+Scholarship and educational support programs for students.
+</p>
+
+</div>
+
+</div>
+
+<div class="community-card">
+
+<img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?q=80&w=1400&auto=format&fit=crop">
+
+<div class="community-content">
+
+<h3>Business Meet</h3>
+
+<p>
+Connecting entrepreneurs and professionals for business growth.
+</p>
+
+</div>
+
+</div>
+
+<div class="community-card">
+
+<img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=1400&auto=format&fit=crop">
+
+<div class="community-content">
+
+<h3>Social Unity</h3>
+
+<p>
+Creating stronger connections and digital community support.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- NEWS -->
+
+<section class="section" id="news">
+
+<h2 class="section-title">
+Latest Community News
+</h2>
+
+<div class="news-grid">
+
+<div class="news-card">
+
+<div class="news-date">
+15 September 2026
+</div>
+
+<h3>
+New Membership Drive Started
+</h3>
+
+<p>
+Online registrations are now open for all members.
+</p>
+
+</div>
+
+<div class="news-card">
+
+<div class="news-date">
+20 September 2026
+</div>
+
+<h3>
+Business Networking Event
+</h3>
+
+<p>
+Entrepreneurs invited for premium networking meet.
+</p>
+
+</div>
+
+<div class="news-card">
+
+<div class="news-date">
+1 October 2026
+</div>
+
+<h3>
+Youth Sports Festival
+</h3>
+
+<p>
+Community sports and leadership programs announced.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="section" id="gallery">
+
+<h2 class="section-title">
+Community Gallery
+</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=1400&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=1400&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?q=80&w=1400&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?q=80&w=1400&auto=format&fit=crop">
+
+</div>
+
+</section>
+
+<!-- REGISTER -->
+
+<section class="section" id="register">
+
+<h2 class="section-title">
+Become A Member
+</h2>
+
+<div class="form-box">
+
+<input
+type="text"
+id="name"
+placeholder="Full Name"
+>
+
+<input
+type="email"
+id="email"
+placeholder="Email Address"
+>
+
+<input
+type="password"
+id="password"
+placeholder="Password"
+>
+
+<button onclick="registerUser()">
+Register Member
+</button>
+
+<p id="msg"></p>
+
+</div>
+
+</section>
+
+<!-- ADVERTISEMENT -->
+
+<section class="section" id="advertisement">
+
+<h2 class="section-title">
+Advertisements & Promotions
+</h2>
+
+<div class="ads-wrapper">
+
+<div class="ads-box">
+
+<img
+class="ads-logo"
+src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+>
+
+<h2>
+Promote Your Business
+</h2>
+
+<p>
+Advertise your business and services inside the community.
+</p>
+
+</div>
+
+<div class="ads-box">
+
+<img
+class="ads-logo"
+src="https://cdn-icons-png.flaticon.com/512/2910/2910791.png"
+>
+
+<h2>
+Community Partner
+</h2>
+
+<p>
+Become an official sponsor or partner for community events.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<!-- =========================
+FOOTER
+========================= -->
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<!-- LEFT -->
+
+<div class="footer-box">
+
+<div class="footer-logo">
+Jat<span>Sabha</span>
+</div>
+
+<p class="footer-text">
+
+India’s premium digital community platform
+for members, businesses, events,
+social unity and future growth.
+
+</p>
+
+<div class="social-icons">
+
+<a href="#">🌐</a>
+<a href="#">📘</a>
+<a href="#">📸</a>
+<a href="#">▶️</a>
+
+</div>
+
+</div>
+
+<!-- QUICK LINKS -->
+
+<div class="footer-box">
+
+<h3>
+Quick Links
+</h3>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="#about">About</a></li>
+
+<li><a href="#community">Community</a></li>
+
+<li><a href="news.html">News</a></li>
+
+<li><a href="advertisement.html">Advertisement</a></li>
+
+<li><a href="#register">Register</a></li>
+
+</ul>
+
+</div>
+
+<!-- SERVICES -->
+
+<div class="footer-box">
+
+<h3>
+Our Services
+</h3>
+
+<ul>
+
+<li><a href="#">Member Directory</a></li>
+
+<li><a href="#">Business Network</a></li>
+
+<li><a href="#">Community Events</a></li>
+
+<li><a href="#">Education Support</a></li>
+
+<li><a href="#">Social Activities</a></li>
+
+<li><a href="#">Digital Membership</a></li>
+
+</ul>
+
+</div>
+
+<!-- CONTACT -->
+
+<div class="footer-box">
+
+<h3>
+Contact Us
+</h3>
+
+<p class="contact-item">
+📍 New Delhi, India
+</p>
+
+<p class="contact-item">
+📞 +91 9876543210
+</p>
+
+<p class="contact-item">
+✉ info@jatsabha.com
+</p>
+
+<p class="contact-item">
+🕒 Mon - Sat : 10 AM - 7 PM
+</p>
+
+</div>
+
+</div>
+
+<!-- FOOTER BOTTOM -->
+
+<div class="footer-bottom">
+
+<p>
+
+© 2026 JatSabha Community.
+All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- MODAL -->
+
+<div class="modal" id="modal">
+
+<div class="modal-content">
+
+<div class="close-btn" onclick="closeModal()">
+×
+</div>
+
+<h2 style="margin-bottom:30px;color:#5e1020;">
+Community Members
+</h2>
+
+<div id="modalBody"></div>
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+<!-- =========================
+WELCOME LOGIN MODAL
+========================= -->
+
+<div class="welcome-modal" id="welcomeModal">
+
+    <div class="welcome-box">
+
+        <!-- CLOSE BUTTON -->
+        <span class="close-modal" onclick="closeWelcomeModal()">
+            ×
+        </span>
+
+        <!-- LOGO -->
+        <img
+            src="images/jatsabha-logo.png"
+            class="modal-logo"
+            alt=""
+        >
+
+        <!-- TITLE -->
+        <h1>Login</h1>
+
+        <!-- FORM -->
+        <div class="login-form">
+
+            <label>Email Address</label>
+
+            <input
+                type="email"
+                placeholder="Enter Email"
+                id="loginEmail"
+            >
+
+            <label>Password</label>
+
+            <input
+                type="password"
+                placeholder="Enter Password"
+                id="loginPassword"
+            >
+
+            <button onclick="loginUser()">
+                Submit
+            </button>
+
+        </div>
+
+        <!-- EXTRA -->
+        <div class="modal-extra">
+
+            <a href="#">
+                Forgot your password?
+            </a>
+
+            <hr>
+
+            <p onclick="scrollToRegister()">
+                Create a new account
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+window.onload = function(){
+
+document.getElementById("welcomeModal")
+.style.display = "flex";
+
+};
+
+function closeWelcomeModal(){
+
+document.getElementById("welcomeModal")
+.style.display = "none";
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* DATABASE */
+
+let users = JSON.parse(
+localStorage.getItem('users')
+) || [];
+
+/* UPDATE */
+
+updateStats();
+
+/* REGISTER */
+
+function registerUser(){
+
+let name =
+document.getElementById('name').value;
+
+let email =
+document.getElementById('email').value;
+
+let password =
+document.getElementById('password').value;
+
+let msg =
+document.getElementById('msg');
+
+if(name==='' || email==='' || password===''){
+
+msg.innerHTML='Please fill all fields';
+msg.className='error';
+
+return;
+
+}
+
+let existingUser = users.find(
+user => user.email === email
+);
+
+if(existingUser){
+
+msg.innerHTML='Email already exists';
+msg.className='error';
+
+return;
+
+}
+
+let newUser = {
+
+id:Date.now(),
+name,
+email,
+password
+
+};
+
+users.push(newUser);
+
+localStorage.setItem(
+'users',
+JSON.stringify(users)
+);
+
+msg.innerHTML='Registration Successful';
+msg.className='success';
+
+document.getElementById('name').value='';
+document.getElementById('email').value='';
+document.getElementById('password').value='';
+
+updateStats();
+
+}
+
+/* UPDATE STATS */
+
+function updateStats(){
+
+document.getElementById('memberCount')
+.innerText = users.length;
+
+}
+
+/* SEARCH */
+
+function searchMembers(){
+
+let input =
+document.getElementById('searchInput')
+.value.toLowerCase();
+
+let filteredUsers = users.filter(user =>
+
+user.name.toLowerCase().includes(input)
+
+||
+
+user.email.toLowerCase().includes(input)
+
+);
+
+openMembers(filteredUsers);
+
+}
+
+/* OPEN MEMBERS */
+
+function openMembers(filteredUsers){
+
+document.getElementById('modal')
+.style.display='flex';
+
+let body =
+document.getElementById('modalBody');
+
+body.innerHTML='';
+
+if(filteredUsers.length===0){
+
+body.innerHTML=`
+
+<div class="member-card">
+<h3>No Member Found</h3>
+</div>
+
+`;
+
+return;
+
+}
+
+filteredUsers.forEach(user=>{
+
+let div=document.createElement('div');
+
+div.classList.add('member-card');
+
+div.innerHTML=`
+
+<h3>${user.name}</h3>
+
+<p>${user.email}</p>
+
+`;
+
+body.appendChild(div);
+
+});
+
+}
+
+/* OPEN MODAL */
+
+function openModal(){
+
+openMembers(users);
+
+}
+
+/* CLOSE MODAL */
+
+function closeModal(){
+
+document.getElementById('modal')
+.style.display='none';
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* AUTO OPEN MODAL */
+
+window.addEventListener("load", function(){
+
+    document.getElementById("welcomeModal")
+    .style.display = "flex";
+
+});
+
+/* CLOSE MODAL */
+
+function closeWelcomeModal(){
+
+    document.getElementById("welcomeModal")
+    .style.display = "none";
+
+}
+
+/* LOGIN USER */
+
+function loginUser(){
+
+    let email =
+    document.getElementById("loginEmail").value;
+
+    let password =
+    document.getElementById("loginPassword").value;
+
+    let users = JSON.parse(
+        localStorage.getItem("users")
+    ) || [];
+
+    let validUser = users.find(user =>
+
+        user.email === email
+        &&
+        user.password === password
+
+    );
+
+    if(validUser){
+
+        alert("Welcome " + validUser.name);
+
+        closeWelcomeModal();
+
+    }
+    else{
+
+        alert("Invalid Email or Password");
+
+    }
+
+}
+
+/* SCROLL TO REGISTER */
+
+function scrollToRegister(){
+
+    closeWelcomeModal();
+
+    document.getElementById("register")
+    .scrollIntoView({
+
+        behavior:"smooth"
+
+    });
+
+}
+
+
+</script>
+
+
+
+
+</body>
+</html>
